@@ -17,8 +17,13 @@ Date: 2/15/2024
 ### Part 1
 
 a. What does this program do?
+
+This program turns the LED on for one second, and then off for one second, repeatedly. 
+
 b. What are the major sections of the computer program and what does each section do?
 
+There are two major sections of this program; the setup section, which runs once when the board receives power, and the loop, which runs repeatedly forever. 
+ 
 ### Part 2
 
 ### Part 3
@@ -33,7 +38,7 @@ values you can detect with this circuit?
 
 a. What is the value of your delay now?
 
-> The value of our delay is 10. 
+> The value of our delay is 10 counts. 
 
 b. What field may this “persistence of vision” play a greater role in?
 
@@ -53,13 +58,18 @@ blinking time?
 #### Discussion Question 3:
 a. Does the LED turn on immediately after blocking the light? What about when you remove the object
 blocking the light, does the LED turns of immediately?
+
+> With the original delay settings, the LED does not turn on and off immediately. However, we can change the delay so that it does react immediately. 
+
 Replace the 10k resistor with another LED (negative leg to ground).
 
 b. What happens when you place your finger over the photoresistor?
+> The new LED dims when you place a finger on the photoresistor. 
 
 c. How does this help you visualize Ohm’s Law?
+> This demonstrates Ohms law because covering the photoresistor increases its resistance, which also increases the voltage drop across the photoresistor, and therefore means less voltage is getting through to the LED. 
 
 #### Discussion Question 4: Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED
-brightness when you turn the knob of the potentiometer
+brightness when you turn the knob of the potentiometer. 
 
 ## Conclusion
