@@ -1,4 +1,4 @@
-# Lab 4 Report - Go Big: Operational Amplifiers *****Incomplete***
+# Lab 5 Report - The Brain: Microcontrollers *****Incomplete***
 
 Group members:
 * Anastasia Myers
