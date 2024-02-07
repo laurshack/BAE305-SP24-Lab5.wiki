@@ -19,7 +19,12 @@ Date: 2/15/2024
 a. What does this program do?
 b. What are the major sections of the computer program and what does each section do?
 
+### Part 2
 
+### Part 3
+
+Try different objects to block the light on the photoresistor. What is the minimum and maximum analog
+values you can detect with this circuit?
 
 
 ## Discussion
@@ -54,5 +59,7 @@ b. What happens when you place your finger over the photoresistor?
 
 c. How does this help you visualize Ohm’s Law?
 
+#### Discussion Question 4: Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED
+brightness when you turn the knob of the potentiometer
 
 ## Conclusion
