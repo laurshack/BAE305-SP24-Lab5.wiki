@@ -24,16 +24,15 @@ b. What are the major sections of the computer program and what does each sectio
 
 ## Discussion
 
-#### Discussion question 1: Your LED flashes with a delay from the uploaded code. Decrease this delay until the LED just stops blinking.
-That is, the point where the light is still blinking, but appears to stay constantly illuminated.
+#### Discussion question 1: Your LED flashes with a delay from the uploaded code. Decrease this delay until the LED just stops blinking. That is, the point where the light is still blinking, but appears to stay constantly illuminated.
 
 a. What is the value of your delay now?
 
-The value of our delay is 10. 
+> The value of our delay is 10. 
 
 b. What field may this “persistence of vision” play a greater role in?
 
-Persistence of vision is used in animation because it allows animators to use less frames to still produce smooth and lifelike movement. 
+> Persistence of vision is used in animation because it allows animators to use less frames to still produce smooth and lifelike movement. 
 
 c. Discuss this further in your lab report
 
@@ -45,5 +44,15 @@ signal. Likewise, what are the two states which can be conveyed by a digital sig
 
 c. What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED
 blinking time?
+
+#### Discussion Question 3:
+a. Does the LED turn on immediately after blocking the light? What about when you remove the object
+blocking the light, does the LED turns of immediately?
+Replace the 10k resistor with another LED (negative leg to ground).
+
+b. What happens when you place your finger over the photoresistor?
+
+c. How does this help you visualize Ohm’s Law?
+
 
 ## Conclusion
