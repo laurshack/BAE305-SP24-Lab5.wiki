@@ -31,6 +31,7 @@ There are two major sections of this program; the setup section, which runs once
 Try different objects to block the light on the photoresistor. What is the minimum and maximum analog
 values you can detect with this circuit?
 
+The minimum analog value was 3, and the maximum was 910. 
 
 ## Discussion
 
