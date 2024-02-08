@@ -48,10 +48,12 @@ b. What field may this “persistence of vision” play a greater role in?
 c. Discuss this further in your lab report
 
 #### Discussion Question 2:
-a. What is the difference between an analog and a digital signal?
+a. What is the difference between an analog and a digital signal? b. In your lab report, list a few examples of real-world examples which can be described by an analog signal. Likewise, what are the two states which can be conveyed by a digital signal?
 
-b. In your lab report, list a few examples of real-world examples which can be described by an analog
-signal. Likewise, what are the two states which can be conveyed by a digital signal?
+> Analog signals are continuous and can take an infinite number of values that can become infinitely more precise. Most things measured in the real world are analog, such as temperature, time, length, and color. 
+
+> Digital signals use discrete values or steps. Many digital signals convey only on or off, but they can have many values as long as there are less than infinity. 
+
 
 c. What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED
 blinking time?
