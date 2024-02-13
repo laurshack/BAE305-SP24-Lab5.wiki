@@ -13,6 +13,16 @@ The purpose of this lab was to introduce the use of microcontrollers. We worked 
 
 ## Equipment
 
+- Oscilloscope: Tektronix TDS 2012
+- Alienware laptop running Arduino IDE
+- Resistor: 330kΩ, 10kΩ
+- SparkFun Inventor's Kit
+> - RedBoard
+> - Photoresistor
+> - LED
+> - 10kΩ Potentiometer 
+> - Button
+
 ## Testing, Design, and Methods
 
 ## Results
