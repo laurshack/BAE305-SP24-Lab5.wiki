@@ -54,7 +54,23 @@ void loop() {
 
 2. Open the Analog Read Serial program which is included with Arduino IDE. (File>Examples>Basics>AnalogReadSerial)
 
-3. Manipulate the provided code to create a code where the LED blinking speed is changed by the amount of current flowing out of the potentiometer.
+3. Manipulate the provided code to create a code where the LED blinking speed is changed by the amount of current flowing out of the potentiometer. The modified code looked like the following
+
+```
+void setup() {
+  Serial.begin(9600);
+}
+
+void loop() {
+  int sensorValue = analogRead(A0);
+  Serial.println(sensorValue);
+  delay(1);  
+   digitalWrite(LED_BUILTIN, HIGH);  
+  delay(sensorValue);                      
+  digitalWrite(LED_BUILTIN, LOW);   
+  delay(sensorValue);     
+}
+```
 
 ### Part 3 - Controlling an LED with a photoresistor
 
