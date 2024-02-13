@@ -25,6 +25,33 @@ The purpose of this lab was to introduce the use of microcontrollers. We worked 
 
 ## Testing, Design, and Methods
 
+### Part 1 - Blinking an LED
+
+1. Construct the circuit below on a breadboard, connecting to the correct RedBoard ports.
+
+2. Connect Arduino IDE-capable laptop to RedBoard. 
+
+3. Open blink program which is included with Arduino IDE. (File>Examples>Basics>Blink)
+
+
+### Part 2 - Controlling an LED with a potentiometer 
+
+1. Construct the circuit below on a breadboard, connecting to the correct RedBoard ports.
+
+2. Open the Analog Read Serial program which is included with Arduino IDE. (File>Examples>Basics>AnalogReadSerial)
+
+3. Manipulate the provided code to create a code where the LED blinking speed is changed by the amount of current flowing out of the potentiometer.
+
+### Part 3 - Controlling an LED with a photoresistor
+
+1. Construct the circuit below on a breadboard, connecting to the correct RedBoard ports.
+
+
+### Part 4 - LED dimmer using PWM
+
+1. Construct the circuit below on a breadboard, connecting to the correct RedBoard ports.
+
+
 ## Results
 ### Part 1
 
