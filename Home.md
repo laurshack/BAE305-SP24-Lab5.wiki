@@ -54,7 +54,7 @@ void loop() {
 
 2. Open the Analog Read Serial program which is included with Arduino IDE. (File>Examples>Basics>AnalogReadSerial)
 
-3. Manipulate the provided code to create a code where the LED blinking speed is changed by the amount of current flowing out of the potentiometer. The modified code looked like the following
+3. Manipulate the provided code to create a code where the LED blinking speed is changed by the amount of voltage from the potentiometer. The modified code looked like the following
 
 ```
 void setup() {
@@ -76,10 +76,18 @@ void loop() {
 
 1. Construct the circuit below on a breadboard, connecting to the correct RedBoard ports.
 
+2. Using the Analog Serial Program (File>Examples>Basics>AnalogReadSerial) read voltage across the photoresistor.
+
+3. Edit the code so the LED turns on or off depending on the photoresistor's input. The modified code looked like the following
+
 
 ### Part 4 - LED dimmer using PWM
 
 1. Construct the circuit below on a breadboard, connecting to the correct RedBoard ports.
+
+2. Using the Analog Serial Program (File>Examples>Basics>AnalogReadSerial) read voltage across the potentiometer.
+
+3. Map the value of the Potentiometer. The Code used looks like the following
 
 
 ## Results
