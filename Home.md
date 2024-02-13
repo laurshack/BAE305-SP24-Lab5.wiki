@@ -4,10 +4,12 @@ Group members:
 * Anastasia Myers
 * Lauren Shackleford
 * Rebecca Stacy
->
+
 Date: 2/15/2024
 
 ## Summary
+
+The purpose of this lab was to introduce the use of microcontrollers. We worked with a red board, which was controlled using Arduino software. The goal of this lab was to create and control several circuits. The first circuit created was to demonstrate the ability to control voltage output through the red board which caused an LED to blink. The second and third circuits utilized live data collected from the circuit to determine how much voltage should be supplied to the LED. For example, in circuit three a photoresistor was used to create a circuit where the LED would only turn on when it was dim. This lab helped us feel more confident using microcontrollers to control circuits. The most interesting part of this lab was creating circuits that would utilize real-time data to change the amount of voltage supplied to the LED.
 
 ## Equipment
 
