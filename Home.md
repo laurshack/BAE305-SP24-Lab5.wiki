@@ -153,3 +153,7 @@ c. How does this help you visualize Ohm’s Law?
 brightness when you turn the knob of the potentiometer. 
 
 ## Conclusion
+
+This lab introduced us to the microcontroller. A microcontroller is defined as a compact device that has a processor, memory as well as input and output capabilities. The microcontroller we worked with in the lab was a RedBoard. This lab also introduced us to the Arduino IDE software which can be used to create circuits capable of reacting nearly instantaneously. A few other components that we worked with included a potentiometer and a photoresistor, both of these components are capable of producing variable voltage outputs. This capability was used to create circuits that changed based on measured voltage. We also worked with Pulse width modulation (PWM) 
+
+In this lab we learned
