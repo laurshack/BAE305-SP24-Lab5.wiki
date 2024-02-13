@@ -31,8 +31,22 @@ The purpose of this lab was to introduce the use of microcontrollers. We worked 
 
 2. Connect Arduino IDE-capable laptop to RedBoard. 
 
-3. Open blink program which is included with Arduino IDE. (File>Examples>Basics>Blink)
+3. Open blink program which is included with Arduino IDE. (File>Examples>Basics>Blink) 
 
+4. Manipulate the LED's delay until the LED appears to no longer be flashing and record the associated value. The modified code looked like the following
+                    
+```
+ void setup() {
+  pinMode(LED_BUILTIN, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(LED_BUILTIN, HIGH);  
+  delay(1000);                      
+  digitalWrite(LED_BUILTIN, LOW);   
+  delay(1000);                      
+}
+```
 
 ### Part 2 - Controlling an LED with a potentiometer 
 
