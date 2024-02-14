@@ -95,11 +95,11 @@ void loop() {
 
 a. What does this program do?
 
-This program turns the LED on for one second, and then off for one second, repeatedly. 
+> This program turns the LED on for one second, and then off for one second, repeatedly. 
 
 b. What are the major sections of the computer program and what does each section do?
 
-There are two major sections of this program; the setup section, which runs once when the board receives power, and the loop, which runs repeatedly forever. 
+> There are two major sections of this program; the setup section, which runs once when the board receives power, and the loop, which runs repeatedly forever. 
  
 ### Part 2
 
@@ -108,7 +108,7 @@ There are two major sections of this program; the setup section, which runs once
 Try different objects to block the light on the photoresistor. What is the minimum and maximum analog
 values you can detect with this circuit?
 
-The minimum analog value was 3, and the maximum was 910. 
+> The minimum analog value was 3, and the maximum was 910. 
 
 ## Discussion
 
