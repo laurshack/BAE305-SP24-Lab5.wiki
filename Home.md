@@ -132,16 +132,13 @@ a. What is the difference between an analog and a digital signal? b. In your lab
 > Digital signals use discrete values or steps. Many digital signals convey only on or off, but they can have many values as long as there are less than infinity. 
 
 
-c. What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED
-blinking time?
-
+c. What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED blinking time?
+ 
 #### Discussion Question 3:
 a. Does the LED turn on immediately after blocking the light? What about when you remove the object
 blocking the light, does the LED turns of immediately?
 
 > With the original delay settings, the LED does not turn on and off immediately. However, we can change the delay so that it does react immediately. 
-
-Replace the 10k resistor with another LED (negative leg to ground).
 
 b. What happens when you place your finger over the photoresistor?
 > The new LED dims when you place a finger on the photoresistor. 
@@ -151,7 +148,7 @@ c. How does this help you visualize Ohm’s Law?
 
 #### Discussion Question 4: Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED
 brightness when you turn the knob of the potentiometer. 
-
+> 
 ## Conclusion
 
 This lab introduced us to the microcontroller. A microcontroller is defined as a compact device that has a processor, memory as well as input and output capabilities. The microcontroller we worked with in the lab was a RedBoard. This lab also introduced us to the Arduino IDE software which can be used to create circuits capable of reacting nearly instantaneously. A few other components that we worked with included a potentiometer and a photoresistor, both of these components are capable of producing variable voltage outputs. This capability was used to create circuits that changed based on measured voltage. We also worked with Pulse width modulation (PWM) to generate analog signals derived from digital code. 
