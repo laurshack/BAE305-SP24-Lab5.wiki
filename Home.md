@@ -153,7 +153,6 @@ b. There are two major sections of this program: the setup section, which runs o
  
 ### Part 2
 
-
 The delay of the blinking LED increased with increasing resistance from the potentiometer.
 
 | ![image](https://github.com/laurshack/BAE305-SP24-Lab5/assets/156240511/27d8826b-f25f-4c3d-918e-db7050ceea53) | 
@@ -177,9 +176,13 @@ The delay of the blinking LED increased with increasing resistance from the pote
 | :--: |
 | LED turned on once the lights in the room were off |
 
+
+| ![image](https://github.com/laurshack/BAE305-SP24-Lab5/assets/156240511/773a84ab-f19b-4c78-886c-1699de3ce4b4)|
+| :--: |
+| ![image](https://github.com/laurshack/BAE305-SP24-Lab5/assets/156240511/df0a1090-cdf5-44db-b807-841bea315596) |
+| New LED dims when finger blocks the photoresistor |
+
 ### Part 4
-
-
 
 ## Discussion
 
