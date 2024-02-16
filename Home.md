@@ -169,6 +169,10 @@ The delay of the blinking LED increased with increasing resistance from the pote
 
 - When trying different objects to block the light on the photoresistor, the minimum analog value detected was 3, and the maximum was 910.
 
+![image](https://github.com/laurshack/BAE305-SP24-Lab5/assets/156240511/d3c78a41-65ee-44f4-84c6-60f14ecdb940)
+| :--: |
+| Blocking photoresistor with finger |
+
 ![image](https://github.com/laurshack/BAE305-SP24-Lab5/assets/156240511/99a3c52e-5f87-428a-a3f3-7da9010c21f2)
 | :--: |
 | LED turned on once the lights in the room were off |
