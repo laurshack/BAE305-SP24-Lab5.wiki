@@ -169,7 +169,15 @@ c. How does this help you visualize Ohm’s Law? (*this question refers to the c
 > This demonstrates Ohms law because covering the photoresistor increases its resistance, which also increases the voltage drop across the photoresistor, and therefore means less voltage is getting through to the LED. 
 
 #### Discussion Question 4: Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer. 
-> When the knob of the potentiometer is turned, the LED dims and brightens. 
+> When the knob of the potentiometer is turned, the LED dims and brightens. The signal on the oscilloscope changes as shown below: 
+
+| ![image](https://github.com/laurshack/BAE305-SP24-Lab5/assets/156240511/a6fd5764-e1c0-4139-aa78-df05ce14c0d7) |
+| :----: |
+| Potentiometer turned to higher R |
+
+| ![image](https://github.com/laurshack/BAE305-SP24-Lab5/assets/156240511/fb368218-ed3d-4960-9d3b-1123e57d0a6b) |
+| :----: |
+| Potentiometer turned to lower R |
 
 
 ## Conclusion
