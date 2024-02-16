@@ -151,7 +151,9 @@ a. This program turns the LED on for one second, and then off for one second, re
 
 b. There are two major sections of this program: the setup section, which runs once when the board receives power, and the loop, which runs repeatedly forever. 
  
-![image](https://github.com/laurshack/BAE305-SP24-Lab5/assets/156240511/ded635dd-d98b-45a1-a037-b5257dd023ba)
+| ![image](https://github.com/laurshack/BAE305-SP24-Lab5/assets/156240511/ded635dd-d98b-45a1-a037-b5257dd023ba) |
+| :---: |
+| *Figure 6* - |
 
 
 ### Part 2
@@ -161,11 +163,11 @@ The delay of the blinking LED increased with increasing resistance from the pote
 | ![image](https://github.com/laurshack/BAE305-SP24-Lab5/assets/156240511/27d8826b-f25f-4c3d-918e-db7050ceea53) | 
 | :--: |
 | ![image](https://github.com/laurshack/BAE305-SP24-Lab5/assets/156240511/dda6b293-4dc9-4473-af88-d64cf9c3e76e) |
-| Turning the potentiometer to decrease resistance led to more rapid blinking |
+| *Figure 7* - Turning the potentiometer to decrease resistance led to more rapid blinking |
 
 | ![image](https://github.com/laurshack/BAE305-SP24-Lab5/assets/156240511/028b4bef-3255-4962-be6d-b5f9561a8a8d) |
 | :--: |
-| Serial Monitor outputs |
+| *Figure 8* - Serial Monitor outputs |
 
 ### Part 3
 
@@ -173,11 +175,11 @@ The delay of the blinking LED increased with increasing resistance from the pote
 
 ![image](https://github.com/laurshack/BAE305-SP24-Lab5/assets/156240511/d3c78a41-65ee-44f4-84c6-60f14ecdb940)
 | :--: |
-| Blocking photoresistor with finger |
+| *Figure 9* - Blocking photoresistor with finger |
 
 ![image](https://github.com/laurshack/BAE305-SP24-Lab5/assets/156240511/99a3c52e-5f87-428a-a3f3-7da9010c21f2)
 | :--: |
-| LED turned on once the lights in the room were off |
+| *Figure 10* - LED turned on once the lights in the room were off |
 
 > See discussion question 3 for final circuit
 
@@ -222,7 +224,7 @@ b. What happens when you place your finger over the photoresistor? (*this questi
 | ![image](https://github.com/laurshack/BAE305-SP24-Lab5/assets/156240511/773a84ab-f19b-4c78-886c-1699de3ce4b4)|
 | :--: |
 | ![image](https://github.com/laurshack/BAE305-SP24-Lab5/assets/156240511/df0a1090-cdf5-44db-b807-841bea315596) |
-| New LED dims when finger blocks the photoresistor |
+| *Figure 11* - New LED dims when finger blocks the photoresistor |
 
 
 c. How does this help you visualize Ohm’s Law? (*this question refers to the circuit in figure 4*)
@@ -235,11 +237,11 @@ c. How does this help you visualize Ohm’s Law? (*this question refers to the c
 
 | ![image](https://github.com/laurshack/BAE305-SP24-Lab5/assets/156240511/a6fd5764-e1c0-4139-aa78-df05ce14c0d7) |
 | :----: |
-| Potentiometer turned to higher R |
+| *Figure 12* - Potentiometer turned to higher R |
 
 | ![image](https://github.com/laurshack/BAE305-SP24-Lab5/assets/156240511/fb368218-ed3d-4960-9d3b-1123e57d0a6b) |
 | :----: |
-| Potentiometer turned to lower R |
+| *Figure 13* - Potentiometer turned to lower R |
 
 
 ## Conclusion
