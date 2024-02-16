@@ -109,7 +109,7 @@ void loop() {
 
 2. Using the Analog Serial Program (File>Examples>Basics>AnalogReadSerial) read voltage across the potentiometer.
 
-3. Map the value of the Potentiometer. The Code used looks like the following:
+3. Map the value of the Potentiometer. The code used looks like the following:
 
 
 ## Results
@@ -137,7 +137,6 @@ b. What field may this “persistence of vision” play a greater role in?
 
 > Persistence of vision is used in animation because it allows animators to use less frames to still produce smooth and lifelike movement. 
 
-c. Discuss this further in your lab report
 
 #### Discussion Question 2:
 a. What is the difference between an analog and a digital signal? b. In your lab report, list a few examples of real-world examples which can be described by an analog signal. Likewise, what are the two states which can be conveyed by a digital signal?
