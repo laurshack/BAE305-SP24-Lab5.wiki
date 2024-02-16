@@ -1,4 +1,4 @@
-# Lab 5 Report - The Brain: Microcontrollers *****Incomplete***
+# Lab 5 Report - The Brain: Microcontrollers
 
 Group members:
 * Anastasia Myers
