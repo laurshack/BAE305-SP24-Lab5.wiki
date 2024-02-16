@@ -127,6 +127,23 @@ void loop() {
 
 3. Map the value of the Potentiometer. The code used looks like the following:
 
+```
+void setup() {
+  Serial.begin(9600);
+  pinMode(LED_BUILTIN, OUTPUT);
+}
+
+void loop() {
+  int sensorValue = analogRead(A0);
+  Serial.println(sensorValue);
+
+  int brightness = map(sensorValue, 0, 1023, 0, 255);
+
+   digitalWrite(LED_BUILTIN, sensorValue);  
+  delay(10);                       
+     
+}
+```
 
 ## Results
 ### Part 1
