@@ -119,7 +119,7 @@ a. This program turns the LED on for one second, and then off for one second, re
 b. There are two major sections of this program: the setup section, which runs once when the board receives power, and the loop, which runs repeatedly forever. 
  
 ### Part 2
-
+The delay of the blinking LED increased with increasing resistance from the potentiometer.
 
 ### Part 3
 
