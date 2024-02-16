@@ -84,9 +84,19 @@ void loop() {
 
 1. Construct the circuit below on a breadboard, connecting to the correct RedBoard ports.
 
+| ![Circuit 3](https://github.com/laurshack/BAE305-SP24-Lab5/blob/main/circuit4.png) |
+| :--: |
+| *Figure 3* - Circuit 3, Version 1 |
+
 2. Using the Analog Serial Program (File>Examples>Basics>AnalogReadSerial) read voltage across the photoresistor.
 
-3. Edit the code so the LED turns on or off depending on the photoresistor's input. The modified code looked like the following
+3. Edit the code so the LED turns on or off depending on the photoresistor's input. The modified code looked like the following:
+
+4. To visualize Ohm's Law, modify the circuit to look like the following.
+
+| ![Circuit 3](https://github.com/laurshack/BAE305-SP24-Lab5/blob/main/circuit5.png)|
+| :--: |
+| *Figure 4* - Circuit 3, Version 2 |
 
 
 ### Part 4 - LED dimmer using PWM
@@ -144,14 +154,14 @@ c. What happens to the Serial Monitor Refresh rate as you move the potentiometer
 
 #### Discussion Question 3:
 a. Does the LED turn on immediately after blocking the light? What about when you remove the object
-blocking the light, does the LED turns of immediately?
+blocking the light, does the LED turns of immediately? (*this question refers to the circuit in figure 3*)
 
 > With the original delay settings, the LED does not turn on and off immediately. However, we can change the delay so that it does react immediately. 
 
-b. What happens when you place your finger over the photoresistor?
+b. What happens when you place your finger over the photoresistor? (*this question refers to the circuit in figure 4*)
 > The new LED dims when you place a finger on the photoresistor. 
 
-c. How does this help you visualize Ohm’s Law?
+c. How does this help you visualize Ohm’s Law? (*this question refers to the circuit in figure 4*)
 > This demonstrates Ohms law because covering the photoresistor increases its resistance, which also increases the voltage drop across the photoresistor, and therefore means less voltage is getting through to the LED. 
 
 #### Discussion Question 4: Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer. 
