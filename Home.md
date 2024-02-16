@@ -179,7 +179,11 @@ The delay of the blinking LED increased with increasing resistance from the pote
 | :--: |
 | LED turned on once the lights in the room were off |
 
+> See discussion question 3 for final circuit
+
 ### Part 4
+> See discussion question 4
+
 
 ## Discussion
 
