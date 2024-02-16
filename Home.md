@@ -154,7 +154,7 @@ a. What is the difference between an analog and a digital signal? b. In your lab
 
 
 c. What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED blinking time?
- 
+ > Moving the potentiometer allowed higher or lower current to pass through, therefore increasing or decreasing the refresh rate of the serial monitor along with the brightness of the LED. 
 
 #### Discussion Question 3:
 a. Does the LED turn on immediately after blocking the light? What about when you remove the object
