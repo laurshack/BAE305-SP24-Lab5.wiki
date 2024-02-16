@@ -37,7 +37,7 @@ The purpose of this lab was to introduce the use of microcontrollers. We worked 
 
 3. Open blink program which is included with Arduino IDE. (File>Examples>Basics>Blink) 
 
-4. Manipulate the LED's delay until the LED appears to no longer be flashing and record the associated value. The modified code looked like the following
+4. Manipulate the LED's delay until the LED appears to no longer be flashing and record the associated value. The modified code looked like the following:
                     
 ```
  void setup() {
@@ -62,7 +62,7 @@ void loop() {
 
 2. Open the Analog Read Serial program which is included with Arduino IDE. (File>Examples>Basics>AnalogReadSerial)
 
-3. Manipulate the provided code to create a code where the LED blinking speed is changed by the amount of voltage from the potentiometer. The modified code looked like the following
+3. Manipulate the provided code to create a code where the LED blinking speed is changed by the amount of voltage from the potentiometer. The modified code looked like the following:
 
 ```
 void setup() {
@@ -109,7 +109,7 @@ void loop() {
 
 2. Using the Analog Serial Program (File>Examples>Basics>AnalogReadSerial) read voltage across the potentiometer.
 
-3. Map the value of the Potentiometer. The Code used looks like the following
+3. Map the value of the Potentiometer. The Code used looks like the following:
 
 
 ## Results
