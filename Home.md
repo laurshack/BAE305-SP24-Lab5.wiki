@@ -153,7 +153,7 @@ b. There are two major sections of this program: the setup section, which runs o
  
 | ![image](https://github.com/laurshack/BAE305-SP24-Lab5/assets/156240511/ded635dd-d98b-45a1-a037-b5257dd023ba) |
 | :---: |
-| *Figure 6* - |
+| *Figure 6* - Circuit running the original blink program |
 
 
 ### Part 2
