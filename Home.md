@@ -101,7 +101,11 @@ void loop() {
 
 ### Part 4 - LED dimmer using PWM
 
-1. Construct the circuit below on a breadboard, connecting to the correct RedBoard ports.
+1. Construct the circuit below on a breadboard, connecting to the correct RedBoard ports. The LED pin must be PWM capable.
+
+| ![Circuit 4](https://github.com/laurshack/BAE305-SP24-Lab5/blob/main/circuit_pwm.png)|
+| :--: |
+| *Figure 5* - Circuit 4 |
 
 2. Using the Analog Serial Program (File>Examples>Basics>AnalogReadSerial) read voltage across the potentiometer.
 
