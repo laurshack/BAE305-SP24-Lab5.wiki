@@ -161,6 +161,10 @@ The delay of the blinking LED increased with increasing resistance from the pote
 | ![image](https://github.com/laurshack/BAE305-SP24-Lab5/assets/156240511/dda6b293-4dc9-4473-af88-d64cf9c3e76e) |
 | Turning the potentiometer to decrease resistance led to more rapid blinking |
 
+| ![image](https://github.com/laurshack/BAE305-SP24-Lab5/assets/156240511/028b4bef-3255-4962-be6d-b5f9561a8a8d) |
+| :--: |
+| Serial Monitor outputs |
+
 ### Part 3
 
 - When trying different objects to block the light on the photoresistor, the minimum analog value detected was 3, and the maximum was 910.
