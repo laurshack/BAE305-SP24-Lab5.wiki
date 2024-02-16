@@ -114,14 +114,8 @@ void loop() {
 
 ## Results
 ### Part 1
-
-a. What does this program do?
-
-> This program turns the LED on for one second, and then off for one second, repeatedly. 
-
-b. What are the major sections of the computer program and what does each section do?
-
-> There are two major sections of this program; the setup section, which runs once when the board receives power, and the loop, which runs repeatedly forever. 
+a. This program turns the LED on for one second, and then off for one second, repeatedly. 
+b. There are two major sections of this program: the setup section, which runs once when the board receives power, and the loop, which runs repeatedly forever. 
  
 
 ### Part 3
