@@ -145,6 +145,9 @@ The delay of the blinking LED increased with increasing resistance from the pote
 | :--: |
 | LED turned on once the lights in the room were off |
 
+### Part 4
+
+
 
 ## Discussion
 
