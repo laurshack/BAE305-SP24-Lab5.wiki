@@ -29,6 +29,10 @@ The purpose of this lab was to introduce the use of microcontrollers. We worked 
 
 1. Construct the circuit below on a breadboard, connecting to the correct RedBoard ports.
 
+| ![Circuit 1](https://github.com/laurshack/BAE305-SP24-Lab5/blob/main/circuit1.png) |
+| :--: |
+| *Figure 1* - Circuit 1 |
+
 2. Connect Arduino IDE-capable laptop to RedBoard. 
 
 3. Open blink program which is included with Arduino IDE. (File>Examples>Basics>Blink) 
@@ -51,6 +55,10 @@ void loop() {
 ### Part 2 - Controlling an LED with a potentiometer 
 
 1. Construct the circuit below on a breadboard, connecting to the correct RedBoard ports.
+
+| ![Circuit 2](https://github.com/laurshack/BAE305-SP24-Lab5/blob/main/circuit_2.png) |
+| :--: |
+| *Figure 2* - Circuit 2 |
 
 2. Open the Analog Read Serial program which is included with Arduino IDE. (File>Examples>Basics>AnalogReadSerial)
 
