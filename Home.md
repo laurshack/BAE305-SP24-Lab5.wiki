@@ -92,6 +92,22 @@ void loop() {
 
 3. Edit the code so the LED turns on or off depending on the photoresistor's input. The modified code looked like the following:
 
+```
+void setup() {
+  Serial.begin(9600);
+}
+
+void loop() {
+  int sensorValue = analogRead(A0);
+  Serial.println(sensorValue);
+  delay(10);  
+   digitalWrite(LED_BUILTIN, HIGH);  
+  delay(sensorValue);                      
+  digitalWrite(LED_BUILTIN, LOW);   
+  delay(sensorValue);     
+}
+```
+
 4. To visualize Ohm's Law, modify the circuit to look like the following.
 
 | ![Circuit 3](https://github.com/laurshack/BAE305-SP24-Lab5/blob/main/circuit5.png)|
