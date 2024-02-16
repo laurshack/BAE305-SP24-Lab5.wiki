@@ -101,7 +101,6 @@ b. What are the major sections of the computer program and what does each sectio
 
 > There are two major sections of this program; the setup section, which runs once when the board receives power, and the loop, which runs repeatedly forever. 
  
-### Part 2
 
 ### Part 3
 
